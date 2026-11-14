@@ -2,6 +2,8 @@
 
 iOS 7 for the Galaxy S5!
 
+<p align="center"><img src="images/s5-home-screen.jpg" alt="iOS 7 home screen on the Galaxy S5" width="360"></p>
+
 The iOS 7.1.2 userland of an iPod touch 5 (iPod5,1, build 11D257) running on an ARMv7 port of Apple's XNU 2107 kernel, on a
 Samsung Galaxy S5 SM-G900M (`klte`, Qualcomm MSM8974PRO-AC / Snapdragon 801).
 
